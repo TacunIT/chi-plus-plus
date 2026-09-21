@@ -83,7 +83,7 @@ collections:
       - 13.data-types.md
       - 14.program-structure.md
       - 15.operators.md
-      - 16.preprocessore.md
+      - 16.preprocessor.md
       - 17.memory.md
       - 18.functions.md
       - 19.conditional-instructions.md
