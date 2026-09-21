@@ -1,3 +1,12 @@
+## 2.0.7 (September 21, 2026)
+  - fix: corretti refusi nel testo italiano
+  - fix: corretto errore in _config.yml
+  - chore: escluso _atti dal repository Git
+  - chore: aggiunto README in inglese come default
+  - Aggiornata l'introduzione.
+  - Corretto refuso nel README
+  - Rivisto file README
+
 ## 2.0.6 (July 07, 2026)
   - Aggiunti header a file cpp in italiano
   - Aggiunti header a file cpp che ne erano privi
